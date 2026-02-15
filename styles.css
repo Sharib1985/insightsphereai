@@ -1,0 +1,129 @@
+:root {
+  color-scheme: dark;
+  --bg: #070b14;
+  --panel: #0e1523;
+  --card: #131d30;
+  --text: #e8edf8;
+  --muted: #9aa8c2;
+  --accent: #61d4ff;
+  --ok: #8bffb4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top right, #142540, var(--bg));
+  color: var(--text);
+  line-height: 1.45;
+}
+
+.hero,
+main,
+footer {
+  width: min(1100px, 94vw);
+  margin: 0 auto;
+}
+
+.hero {
+  padding: 2.5rem 0 1.25rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 3rem);
+}
+
+h2 {
+  margin: 0 0 0.7rem;
+}
+
+.panel {
+  background: color-mix(in oklab, var(--panel) 90%, #1d3358);
+  border: 1px solid #203357;
+  border-radius: 14px;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.controls {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin: 0.5rem 0 0.75rem;
+}
+
+button {
+  border: 0;
+  background: linear-gradient(120deg, #2c6fee, #24c6dc);
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 0.65rem 1rem;
+  cursor: pointer;
+}
+
+textarea {
+  width: 100%;
+  background: #081224;
+  border: 1px solid #2b3e68;
+  color: var(--text);
+  border-radius: 10px;
+  padding: 0.8rem;
+}
+
+.grid.two {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.8rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid #23355c;
+  border-radius: 12px;
+  padding: 0.75rem;
+}
+
+.results {
+  background: #060f1d;
+  border: 1px solid #1f3152;
+  border-radius: 12px;
+  padding: 0.9rem;
+  overflow-x: auto;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.result-section + .result-section {
+  margin-top: 0.8rem;
+  padding-top: 0.8rem;
+  border-top: 1px dashed #22355f;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.92rem;
+}
+
+td,
+th {
+  border: 1px solid #263d67;
+  padding: 0.45rem;
+  text-align: left;
+}
+
+.ok {
+  color: var(--ok);
+}
+
+footer {
+  padding: 1.3rem 0 2rem;
+  color: var(--muted);
+}

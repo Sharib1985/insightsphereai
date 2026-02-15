@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InsightSphere AI | Market Research Analytics Lab</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>InsightSphere AI</h1>
+      <p>
+        A browser-based analytics lab for advanced market research workflows: from data quality checks
+        and segmentation to pricing, forecasting, and executive storytelling.
+      </p>
+    </header>
+
+    <main>
+      <section class="panel">
+        <h2>1) Load Research Dataset</h2>
+        <p>Paste CSV data (header row required) or load the built-in synthetic market tracker sample.</p>
+        <div class="controls">
+          <button id="loadSample">Load Sample Dataset</button>
+          <button id="analyzeData">Run Full Analytics Pipeline</button>
+        </div>
+        <textarea id="csvInput" rows="10" placeholder="Example: respondent,age,income,satisfaction,awareness,price_point,sales\n1,34,82000,7.2,80,19.99,2450"></textarea>
+      </section>
+
+      <section class="panel">
+        <h2>2) Analytics Tasks</h2>
+        <div class="grid two">
+          <article class="card">
+            <h3>Data Quality + Profiling</h3>
+            <ul>
+              <li>Schema inference + numeric/categorical detection</li>
+              <li>Missingness heatmap summary</li>
+              <li>Distribution metrics and outlier flags</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Descriptive + Inferential</h3>
+            <ul>
+              <li>Means, medians, standard deviations</li>
+              <li>Correlation matrix</li>
+              <li>Simple and multiple linear regression</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Market Segmentation</h3>
+            <ul>
+              <li>K-means clustering with centroid summaries</li>
+              <li>Segment sizing and persona snippets</li>
+              <li>Cross-tab friendly output for activation planning</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Advanced Market Research</h3>
+            <ul>
+              <li>Price elasticity estimation</li>
+              <li>Van Westendorp-style price points</li>
+              <li>Demand forecast via exponential smoothing</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>3) Results</h2>
+        <div id="results" class="results muted">Run the pipeline to generate results.</div>
+      </section>
+    </main>
+
+    <footer>
+      <small>InsightSphere AI • Built for full-stack market research analytics workflows.</small>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
